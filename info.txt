@@ -1,0 +1,13 @@
+# Hi, I'm Samrath Rathor 👋
+
+I'm a B.Sc. graduate building my skills and projects in Data Science.
+
+- Completed a 6-month Data Science internship at Ypsilon IT Solutions Pvt. Ltd.
+- Interested in Python, SQL, Machine Learning, and Deep Learning
+- Working on projects in fraud detection, recommendation systems, and resume matching
+
+## Skills
+Python · SQL · Pandas · NumPy · Scikit-learn · TensorFlow · Flask
+
+## Projects
+Project links coming soon.
